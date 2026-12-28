@@ -92,7 +92,7 @@ Updated daily from the GitHub API.
 | [medical-symptom-assistant](https://github.com/rishijayanath24-cpu/medical-symptom-assistant) | Python | 1 month ago |
 | [legal-document-analyzer](https://github.com/rishijayanath24-cpu/legal-document-analyzer) | Python | 1 month ago |
 | [email-assistant-ollama](https://github.com/rishijayanath24-cpu/email-assistant-ollama) | Python | 1 month ago |
-| [customer-feedback-rpa](https://github.com/rishijayanath24-cpu/customer-feedback-rpa) | Python | 1 month ago |
+| [customer-feedback-rpa](https://github.com/rishijayanath24-cpu/customer-feedback-rpa) | Python | 2 months ago |
 <!-- recent:end -->
 
 ## Tools
